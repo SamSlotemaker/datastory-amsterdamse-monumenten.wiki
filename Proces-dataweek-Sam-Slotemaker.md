@@ -37,6 +37,10 @@ Deze komen uit de volgende dataset: https://maps.amsterdam.nl/monumenten/
 ## Dinsdag 2 december 
 Data verzamelen op straat
 Bij elk monument 25 mensen vragen of zij bekend zijn met het monument en of zij de gedachten er achter kunnen uitleggen.
+Hierbij ging het om echte amsterdammers of mensen die er momenteel woonachtig zijn, en mensen die op dat moment langs het monument liepen, oftewel, mensen waarvan je mag verwachten dat zij het monument kennen.
+
+Data: 
+https://docs.google.com/document/d/1m6tu-zyJmZg8kci5NNhymVJGTdFISyQHHuPyjrE5ubY/edit?usp=sharing
 
 ### conclusie 
 Zelfs de echte Amsterdammer kent de gedachten achter een monument niet, in ieder geval niet veel verder dan: 'oorlogsmonument' bijvoorbeeld.
